@@ -1,0 +1,2 @@
+module A00String {
+}

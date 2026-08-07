@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;zb02.Hibernateutil.java&apos; to &apos;HibernateUtil.java&apos;&#x0D;&#x0A;- Original project: &apos;ZB2HibernateSession&apos;&#x0D;&#x0A;- Original element: &apos;zb02.Hibernateutil.java&apos;&#x0D;&#x0A;- Renamed element: &apos;zb02.HibernateUtil.java&apos;" description="Rename compilation unit &apos;Hibernateutil.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;zb02{Hibernateutil.java" name="HibernateUtil.java" references="false" stamp="1785410358114" version="1.0"/>
+</session>

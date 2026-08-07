@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="java.lang.ArrayIndexOutOfBoundsException"/>
+    <fullyQualifiedTypeName name="c01.Father"/>
+    <fullyQualifiedTypeName name="a.JavaGenrics01GenricsClass"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs01Demo"/>
+    <fullyQualifiedTypeName name="java.security.PublicKey"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs03Student"/>
+    <fullyQualifiedTypeName name="b01.javaOOPs05ParrentClass"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs05ParrentClass"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs06demo"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs07Employee"/>
+    <fullyQualifiedTypeName name="b01.Engine"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs08Car"/>
+    <fullyQualifiedTypeName name="java.lang.Override"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs09Polymorphism"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs09UPI"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs10Abstraction"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs10DemoAbstract"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs10AbsImplement"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs11Demo"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs12Test"/>
+    <fullyQualifiedTypeName name="b01.JavaOOPs12Impl"/>
+    <fullyQualifiedTypeName name="java.util.Collection"/>
+    <fullyQualifiedTypeName name="jakarta.persistence.Entity"/>
+    <fullyQualifiedTypeName name="jakarta.persistence.Table"/>
+    <fullyQualifiedTypeName name="org.hibernate.cfg.Configuration"/>
+    <fullyQualifiedTypeName name="org.hibernate.SessionFactory"/>
+    <fullyQualifiedTypeName name="com.mysql.cj.xdevapi.SessionFactory"/>
+    <fullyQualifiedTypeName name="org.hibernate.Transaction"/>
+    <fullyQualifiedTypeName name="org.hibernate.Session"/>
+    <fullyQualifiedTypeName name="example.Institute"/>
+    <fullyQualifiedTypeName name="jakarta.persistence.Id"/>
+    <fullyQualifiedTypeName name="jakarta.persistence.GeneratedValue"/>
+    <fullyQualifiedTypeName name="jakarta.persistence.Column"/>
+</qualifiedTypeNameHistroy>

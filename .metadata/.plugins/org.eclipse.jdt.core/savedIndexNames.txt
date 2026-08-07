@@ -1,0 +1,24 @@
+INDEX VERSION 1.134+/run/media/snacher/Office/Java_Notes/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index
+3751219785.index
+1185902475.index
+1090624276.index
+4263884339.index
+1403833722.index
+4039465931.index
+4232762072.index
+3754376152.index
+2573312361.index
+889734215.index
+237456822.index
+3976848016.index
+2142221608.index
+4278619980.index
+382651844.index
+1276611721.index
+2205080001.index
+2648650712.index
+3439284146.index
+3405001151.index
+951379846.index
+3766886837.index
